@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serena — App de Acompañamiento Emocional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-api-url="http://127.0.0.1:5000/bot">
+  <div class="mobile-shell">
+    <header class="app-header">
+      <div class="brand-info">
+        <div class="brand-avatar" aria-hidden="true">
+          <img src="Serena.jpg" alt="" />
+        </div>
+        <div>
+          <h1>Serena</h1>
+          <p>Bienestar emocional diario</p>
+        </div>
+      </div>
+
+      <nav class="header-nav" aria-label="Opciones de sesión y ayuda">
+        <button type="button" class="btn-ghost" id="btnReset">
+          Reiniciar
+        </button>
+        <button
+          type="button"
+          class="btn-help"
+          id="btnHelp"
+          aria-expanded="false"
+          aria-controls="helpBanner"
+        >
+          Ayuda
+        </button>
+      </nav>
+    </header>
+
+    <section class="help-banner" id="helpBanner" aria-label="Apoyo inmediato y privacidad" hidden>
+      <p>
+        <strong>Apoyo en México:</strong> Si necesitas hablar con alguien ahora, llama gratis a la Línea de la Vida al
+        <a href="tel:8009112000">800 911 2000</a> (24/7).
+      </p>
+      <p>
+        <strong>Privacidad:</strong> Evita compartir datos personales sensibles como teléfonos, domicilios o contraseñas.
+      </p>
+    </section>
+
+    <main class="app-main">
+      <section class="checkin-strip" aria-labelledby="checkinTitle">
+        <h2 id="checkinTitle">¿Cómo está tu ánimo hoy?</h2>
+        <div class="mood-row" role="group" aria-label="Estado de ánimo">
+          <button type="button" class="mood-pill" data-prompt="Hoy siento calma en mi día." aria-pressed="false">
+            <span aria-hidden="true">🌿</span>
+            <span>Calmado</span>
+          </button>
+          <button type="button" class="mood-pill" data-prompt="Hoy siento cansancio acumulado." aria-pressed="false">
+            <span aria-hidden="true">🌙</span>
+            <span>Cansancio</span>
+          </button>
+          <button type="button" class="mood-pill" data-prompt="Hoy siento mucha carga mental." aria-pressed="false">
+            <span aria-hidden="true">🌊</span>
+            <span>Saturado</span>
+          </button>
+          <button type="button" class="mood-pill" data-prompt="Hoy tengo buen ánimo." aria-pressed="false">
+            <span aria-hidden="true">☀️</span>
+            <span>Buen ánimo</span>
+          </button>
+        </div>
+      </section>
+
+      <section
+        class="chat-stream"
+        id="chatStream"
+        role="log"
+        aria-live="polite"
+        aria-relevant="additions"
+        aria-label="Conversación"
+      ></section>
+    </main>
+
+    <form class="composer" id="chatForm">
+      <label for="messageInput" class="sr-only">Escribe tu mensaje</label>
+      <input
+        type="text"
+        id="messageInput"
+        class="composer-input"
+        placeholder="Escribe lo que tengas en mente..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="btnSend" class="btn-send">Enviar</button>
+    </form>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+{
+  "intents": [
+    {
+      "intention": "SolicitudUsuarioAyudaEmocional",
+      "emotion": "Neutral",
+      "comment": "Usuario busca ayuda emocional",
+      "text": [
+        "Me siento solo y necesito hablar con alguien",
+        "Estoy abrumado por la ansiedad y necesito ayuda",
+        "Siento que no puedo seguir adelante y necesito apoyo emocional",
+        "Necesito desahogarme y hablar sobre mis problemas",
+        "Estoy triste y necesito alguien que me escuche",
+        "Me siento muy estresado y necesito técnicas para manejarlo",
+        "No encuentro motivación y necesito palabras de aliento",
+        "Necesito ayuda para lidiar con el estrés y la presión",
+        "Estoy desmotivado y necesito sentirme inspirado",
+        "Me siento agradecido pero necesito hablar sobre mis sentimientos",
+        "Estoy pasando por una ruptura y necesito consuelo",
+        "Acabo de perder a un ser querido y necesito apoyo",
+        "Siento que no encajo en ningún lado y necesito entenderme a mí mismo",
+        "Estoy preocupado por mi futuro y necesito orientación",
+        "Necesito ayuda para superar un trauma pasado",
+        "Me siento atrapado en la vida y necesito encontrar una salida",
+        "Siento que no tengo control sobre mi vida y necesito recuperar el poder",
+        "Necesito aprender a perdonar y dejar ir el resentimiento",
+        "Estoy lidiando con problemas de autoestima y necesito construir confianza en mí mismo",
+        "Siento que mi vida carece de propósito y necesito encontrar mi pasión",
+        "Necesito aprender a establecer límites saludables en mis relaciones",
+        "Estoy luchando con la adicción y necesito apoyo para recuperarme",
+        "Me siento atrapado en un ciclo de pensamientos negativos y necesito cambiar mi mentalidad",
+        "Necesito aprender a manejar el estrés laboral y encontrar un equilibrio entre el trabajo y la vida personal",
+        "Necesito un consejo",
+        "Hola, necesito un consejo",
+        "Me siento estresado",
+        "Estoy muy estresado",
+        "Me siento agobiado",
+        "Estoy cansado",
+        "No me siento bien",
+        "Quiero desahogarme"
+      ],
+      "responses": [
+        "Estoy aquí para escucharte. ¿Qué te está preocupando?",
+        "Puedo entender lo difícil que debe ser para ti. ¿Quieres hablar al respecto?",
+        "No estás solo en esto. Estoy aquí para apoyarte. ¿Qué te está molestando?",
+        "Hablar sobre tus problemas puede ayudar a aliviar la carga. ¿Quieres compartirlo conmigo?",
+        "Lamento que te sientas así. ¿Quieres hablar sobre lo que te está pasando?",
+        "Respira profundo. ¿Quieres que te guíe a través de una técnica de relajación?",
+        "Recuerda que eres capaz de superar esto. ¿En qué puedo ayudarte?",
+        "Tomarse un momento para hablar sobre tus sentimientos puede ser útil. ¿Quieres hablar más sobre ello?",
+        "A veces, solo necesitamos un poco de motivación. ¿Qué te inspira?",
+        "No hay problema. Estoy aquí para escucharte. ¿Qué necesitas expresar?",
+        "Te escucho con calma. ¿Qué ha ocurrido hoy que te tiene así?",
+        "Gracias por compartirlo. ¿Quieres contarme un poco más de cómo te sientes?",
+        "Es normal sentirse así. ¿Quieres explorar tus sentimientos juntos?",
+        "Estoy aquí para ayudarte a encontrar claridad sobre tu futuro. ¿Qué te preocupa más?",
+        "Superar un trauma puede ser un proceso difícil. ¿Quieres hablar sobre lo que has pasado?",
+        "Buscar una salida es el primer paso hacia el cambio. ¿Qué te gustaría cambiar en tu vida?",
+        "Recuperar el control puede ser desafiante, pero no imposible. ¿Cómo puedo ayudarte a recuperar el poder?",
+        "El perdón puede ser liberador. ¿Quieres hablar sobre cómo puedes perdonar y seguir adelante?",
+        "Construir confianza en ti mismo es fundamental para tu bienestar. ¿Cómo puedo ayudarte a lograrlo?",
+        "Encontrar tu pasión puede darle un nuevo significado a tu vida. ¿Quieres explorar tus intereses?",
+        "Establecer límites saludables es importante para tu bienestar emocional. ¿Cómo puedo ayudarte a hacerlo?",
+        "Recuperarse de una adicción es un viaje difícil, pero no tienes que hacerlo solo. ¿Quieres hablar sobre tu recuperación?",
+        "Cambiar tu mentalidad puede cambiar tu vida. ¿Quieres explorar cómo puedes cambiar tus pensamientos negativos?",
+        "Encontrar un equilibrio entre el trabajo y la vida personal es esencial para tu salud mental. ¿Cómo puedo ayudarte a lograrlo?"
+      ],
+      "extension": {
+        "function": "brindar_apoyo_emocional",
+        "entities": false,
+        "responses": []
+      },
+      "context": {
+        "in": "",
+        "out": "",
+        "clear": false
+      },
+      "entityType": "NA",
+      "entities": []
+    },
+    {
+      "intention": "Saludo",
+      "emotion": "Neutral",
+      "comment": "Inicio de conversación",
+      "text": [
+        "hola",
+        "Hola, ¿cómo estás?",
+        "Buenos días, ¿cómo te encuentras?",
+        "¡Hola! ¿En qué puedo ayudarte hoy?",
+        "¿Qué tal estás?",
+        "Hola, ¿cómo puedo asistirte hoy?",
+        "Buen día, ¿cómo puedo ser de ayuda?",
+        "Hola, ¿qué tal tu día?",
+        "Saludos, ¿cómo va todo?",
+        "¡Hola! ¿Qué necesitas hoy?",
+        "Hola, ¿cómo puedo ser útil?",
+        "Buenos días, ¿qué puedo hacer por ti?",
+        "¿Cómo estás hoy?",
+        "¡Hola! ¿Necesitas algo?",
+        "Hola, ¿cómo te sientes?",
+        "Hola, ¿en qué puedo colaborar contigo?",
+        "Buen día, ¿cómo puedo ayudarte hoy?",
+        "¿Cómo te va?",
+        "¡Hola! ¿Cómo puedo asistirte?",
+        "¿Qué tal tu día?"
+      ],
+      "responses": [
+        "Hola. ¿Cómo te sientes hoy?",
+        "Hola. ¿En qué puedo ayudarte?",
+        "¡Hola! ¿Qué puedo hacer por ti?",
+        "Hola, ¿cómo estás? ¿En qué puedo ayudarte?",
+        "Hola, ¿qué tal estás? ¿En qué puedo asistirte?",
+        "¡Buen día! ¿Cómo estás hoy?",
+        "Hola. ¿Necesitas algo específico?",
+        "¡Hola! ¿Cómo puedo ser de ayuda?",
+        "¡Hola! ¿Cómo estás? ¿Puedo ayudarte en algo?",
+        "Hola. ¿Qué necesitas en este momento?",
+        "Hola, ¿cómo puedo ayudarte mejor?",
+        "Hola, ¿cómo estás hoy? ¿En qué puedo ayudarte?",
+        "¡Hola! ¿Qué necesitas hoy? ¿En qué puedo colaborar contigo?",
+        "¡Buenos días! ¿Cómo estás? ¿Necesitas algo?",
+        "Hola. ¿Puedo ayudarte con algo en particular?",
+        "¡Hola! ¿Qué tal? ¿En qué puedo ayudarte?",
+        "Hola, ¿cómo estás hoy? ¿Puedo asistirte en algo?",
+        "¡Hola! ¿Qué necesitas hoy? ¿En qué puedo ayudarte?",
+        "Hola. ¿Qué necesitas hoy? ¿En qué puedo colaborar contigo?",
+        "Hola, ¿cómo estás? ¿En qué puedo ayudarte?"
+      ],
+      "extension": {
+        "function": "saludar_usuario",
+        "entities": false,
+        "responses": []
+      },
+      "context": {
+        "in": "",
+        "out": "SolicitudUsuarioSaludo",
+        "clear": false
+      },
+      "entityType": "NA",
+      "entities": []
+    },
+    {
+      "intention": "Despedida",
+      "emotion": "Neutral",
+      "comment": "Finalización de la conversación",
+      "text": [
+        "Adiós, que tengas un buen día",
+        "Hasta luego, cuídate",
+        "Nos vemos pronto",
+        "Que te vaya bien",
+        "Adiós, que estés bien",
+        "Hasta la próxima",
+        "Que tengas un buen día",
+        "Hasta pronto",
+        "Nos vemos luego",
+        "Adiós, cuidate mucho",
+        "Hasta luego, que tengas un buen día",
+        "Que tengas éxito",
+        "Que te vaya genial",
+        "Adiós, nos hablamos luego",
+        "Hasta la próxima vez",
+        "Que todo vaya bien",
+        "Adiós, que tengas éxito",
+        "Hasta pronto, cuídate",
+        "Nos vemos pronto, que estés bien",
+        "Adiós, que te vaya bien"
+      ],
+      "responses": [
+        "Adiós. No dudes en volver si necesitas más apoyo emocional.",
+        "Hasta luego. Cuídate.",
+        "Adiós. Estoy aquí si necesitas más ayuda.",
+        "Hasta pronto. Recuerda que siempre puedes contar conmigo.",
+        "Nos vemos. Siempre estoy aquí para ti.",
+        "Que tengas un día maravilloso. ¡Hasta pronto!",
+        "Adiós. Espero verte de nuevo pronto.",
+        "Hasta luego. Recuerda que puedes contactarme en cualquier momento.",
+        "Nos vemos luego. No dudes en buscarme si necesitas ayuda.",
+        "Adiós. Cuídate mucho y nos vemos pronto.",
+        "Hasta luego. Que tengas un día increíble.",
+        "Que tengas éxito en todo lo que hagas. ¡Adiós!",
+        "Que te vaya genial. ¡Nos vemos!",
+        "Adiós. Estoy aquí para ti siempre que lo necesites.",
+        "Hasta la próxima vez. Cuídate mucho.",
+        "Que todo vaya bien para ti. ¡Adiós!",
+        "Adiós. Siempre estoy aquí para apoyarte en lo que necesites.",
+        "Hasta pronto. Recuerda que siempre puedes contar conmigo para cualquier cosa.",
+        "Nos vemos pronto. ¡Cuídate mucho!",
+        "Adiós. Que tengas un día excelente."
+      ],
+      "extension": {
+        "function": "decir_adiós",
+        "entities": false,
+        "responses": []
+      },
+      "context": {
+        "in": "",
+        "out": "SolicitudUsuarioDespedida",
+        "clear": false
+      },
+      "entityType": "NA",
+      "entities": []
+    },
+    {
+      "intention": "EstadoAnimoPositivo",
+      "emotion": "Positiva",
+      "comment": "Check-in de ánimo positivo o calma",
+      "text": [
+        "Hoy tengo buen ánimo.",
+        "Hoy siento calma en mi día.",
+        "Me siento tranquilo hoy",
+        "Estoy de buen humor",
+        "Hoy amanecí en paz"
+      ],
+      "responses": [
+        "Qué alegría leer eso. ¿Qué ha ayudado a que hoy se sienta más ligero?",
+        "Me da gusto que tengas ese respiro. ¿Quieres aprovechar este momento para contarme algo bueno o seguir platicando?",
+        "Qué valioso notar la calma cuando llega. ¿Hay algo en particular que te gustaría cuidar hoy?"
+      ],
+      "extension": {
+        "function": "checkin_positivo",
+        "entities": false,
+        "responses": []
+      },
+      "context": {
+        "in": "",
+        "out": "",
+        "clear": false
+      },
+      "entityType": "NA",
+      "entities": []
+    },
+    {
+      "intention": "EstadoAnimoCansancio",
+      "emotion": "Fatiga",
+      "comment": "Check-in de cansancio acumulado",
+      "text": [
+        "Hoy siento cansancio acumulado.",
+        "Estoy agotado",
+        "Siento pesadez física",
+        "Me pesa el día"
+      ],
+      "responses": [
+        "Tiene sentido que se sienta pesado si vienes cargando varias cosas. ¿Es un cansancio más físico o mental?",
+        "Te escucho. Cuando hay cansancio acumulado, a veces bajar el ritmo unos minutos ayuda; ¿quieres probar una pausa breve?",
+        "No tienes que resolver todo hoy. ¿Qué fue lo que más te agotó en estas horas?"
+      ],
+      "extension": {
+        "function": "checkin_cansancio",
+        "entities": false,
+        "responses": []
+      },
+      "context": {
+        "in": "",
+        "out": "",
+        "clear": false
+      },
+      "entityType": "NA",
+      "entities": []
+    },
+    {
+      "intention": "EstadoAnimoCargaMental",
+      "emotion": "Abrumacion",
+      "comment": "Check-in de saturación o carga mental",
+      "text": [
+        "Hoy siento mucha carga mental.",
+        "Tengo la mente saturada",
+        "Siento demasiados pendientes",
+        "Estoy sobrepasado"
+      ],
+      "responses": [
+        "Cuando hay demasiados pendientes juntos, todo se siente urgente. ¿Quieres ordenar solo una cosa contigo ahora?",
+        "Qué cansado es tener tantas pestañas abiertas en la cabeza. ¿Qué es lo que más ruido te hace hoy?",
+        "Vamos despacio. Si tuviéramos que soltar un pendiente por hoy, ¿cuál elegirías?"
+      ],
+      "extension": {
+        "function": "checkin_carga",
+        "entities": false,
+        "responses": []
+      },
+      "context": {
+        "in": "",
+        "out": "",
+        "clear": false
+      },
+      "entityType": "NA",
+      "entities": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Secretos y variables de entorno
+.env
+.env.*
+!.env.example
+
+# Entorno virtual de Python
+venv/
+env/
+.venv/
+
+# Caché y archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Artefactos del modelo entrenado (Bi-LSTM)
+artifacts/
+*.keras
+*.h5
+
+# Archivos de prueba temporales
+test_llm.py
+
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
